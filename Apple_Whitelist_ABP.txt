@@ -1,0 +1,175 @@
+! Title: Apple Services Allowlist (ABP)
+! Description: ABP-style exception rules for Apple services documented by Apple.
+! Source: https://support.apple.com/en-us/101555
+! Apple documentation published: 2026-08-07 (last listed changes: 2026-07)
+! Created: 2026-12-08
+!
+! Syntax: @@||domain^ = allow this domain and its subdomains.
+! This list intentionally avoids a blanket @@||apple.com^ rule.
+! Region-specific China-only hosts are listed in a commented section at the end.
+!
+! -----------------------------------------------------------------------------
+! App Store, Apps, Books, Music and content/icons
+! -----------------------------------------------------------------------------
+@@||itunes.apple.com^
+@@||apps.apple.com^
+@@||mzstatic.com^
+@@||ppq.apple.com^
+@@||appattest.apple.com^
+@@||apps-marketplace.apple.com^
+@@||api.apple-cloudkit.com^
+@@||gateway.icloud.com^
+@@||statici.icloud.com^
+@@||token.safebrowsing.apple^
+@@||audiocontentdownload.apple.com^
+@@||devimages-cdn.apple.com^
+@@||download.developer.apple.com^
+@@||playground-assets-cdn.apple.com^
+@@||playground-cdn.apple.com^
+@@||sylvan.apple.com^
+
+
+! -----------------------------------------------------------------------------
+! Apple Account, device setup and activation
+! -----------------------------------------------------------------------------
+@@||account.apple.com^
+@@||appleid.cdn-apple.com^
+@@||idmsa.apple.com^
+@@||gsa.apple.com^
+@@||albert.apple.com^
+@@||captive.apple.com^
+@@||gs.apple.com^
+@@||humb.apple.com^
+@@||static.ips.apple.com^
+@@||sq-device.apple.com^
+@@||tbsc.apple.com^
+@@||time-ios.apple.com^
+@@||time.apple.com^
+@@||time-macos.apple.com^
+
+! -----------------------------------------------------------------------------
+! iCloud and related Apple cloud services
+! -----------------------------------------------------------------------------
+@@||apple-cloudkit.com^
+@@||apple-livephotoskit.com^
+@@||cdn-apple.com^
+@@||gc.apple.com^
+@@||icloud.com^
+@@||icloud.apple.com^
+@@||icloud-content.com^
+@@||iwork.apple.com^
+@@||apple-dns.net^
+@@||setup.icloud.com^
+@@||probe.icloud.com^
+@@||pong.icloud.com^
+@@||metrics.icloud.com^
+@@||apple-native-relay.apple.com^
+@@||guzzoni.apple.com^
+@@||smoot.apple.com^
+@@||apple-relay.cloudflare.com^
+@@||apple-relay.fastly-edge.com^
+@@||cp4.cloudflare.com^
+@@||apple-relay.apple.com^
+
+! -----------------------------------------------------------------------------
+! Apple Push Notifications and device management
+! -----------------------------------------------------------------------------
+@@||push.apple.com^
+@@||deviceenrollment.apple.com^
+@@||deviceservices-external.apple.com^
+@@||gdmf.apple.com^
+@@||identity.apple.com^
+@@||iprofiles.apple.com^
+@@||mdmenrollment.apple.com^
+@@||vpp.itunes.apple.com^
+@@||axm-servicediscovery.apple.com^
+@@||business.apple.com^
+@@||school.apple.com^
+@@||api.ent.apple.com^
+@@||api.edu.apple.com^
+@@||vertexsmb.com^
+@@||www.apple.com^
+@@||upload.appleschoolcontent.com^
+@@||api-business.apple.com^
+@@||api-school.apple.com^
+@@||ws-ee-maidsvc.icloud.com^
+@@||axm-adm-enroll.apple.com^
+@@||axm-adm-mdm.apple.com^
+@@||axm-adm-scep.apple.com^
+@@||axm-app.apple.com^
+@@||apple-mapkit.com^
+@@||icons.axm-usercontent-apple.com^
+@@||play.itunes.apple.com^
+@@||ws.school.apple.com^
+@@||pg-bootstrap.itunes.apple.com^
+@@||cls-iosclient.itunes.apple.com^
+@@||cls-ingest.itunes.apple.com^
+
+! -----------------------------------------------------------------------------
+! iOS, iPadOS, macOS and other Apple software updates / recovery
+! -----------------------------------------------------------------------------
+@@||appldnld.apple.com^
+@@||configuration.apple.com^
+@@||gg.apple.com^
+@@||ig.apple.com^
+@@||mesu.apple.com^
+@@||oscdn.apple.com^
+@@||osrecovery.apple.com^
+@@||skl.apple.com^
+@@||swcdn.apple.com^
+@@||swdist.apple.com^
+@@||swdownload.apple.com^
+@@||swscan.apple.com^
+@@||updates-http.cdn-apple.com^
+@@||updates.cdn-apple.com^
+@@||xp.apple.com^
+@@||gdmf-ados.apple.com^
+@@||gsra.apple.com^
+@@||wkms-public.apple.com^
+@@||fcs-keys-pub-prod.cdn-apple.com^
+@@||appldnld.apple.com.edgesuite.net^
+@@||itunes.com^
+
+! -----------------------------------------------------------------------------
+! Apple content caching, beta updates and diagnostics
+! -----------------------------------------------------------------------------
+@@||lcdn-registration.apple.com^
+@@||suconfig.apple.com^
+@@||xp-cdn.apple.com^
+@@||lcdn-locator.apple.com^
+@@||serverstatus.apple.com^
+@@||bpapi.apple.com^
+@@||cssubmissions.apple.com^
+@@||fba.apple.com^
+@@||diagassets.apple.com^
+@@||doh.dns.apple.com^
+
+! -----------------------------------------------------------------------------
+! Certificate validation (Apple and explicitly documented CA endpoints)
+! -----------------------------------------------------------------------------
+@@||certs.apple.com^
+@@||crl.apple.com^
+@@||crl3.digicert.com^
+@@||crl4.digicert.com^
+@@||ocsp.apple.com^
+@@||ocsp.digicert.com^
+@@||ocsp2.apple.com^
+@@||valid.apple.com^
+
+! -----------------------------------------------------------------------------
+! Associated Domains, Tap to Pay and ID Verifier
+! -----------------------------------------------------------------------------
+@@||app-site-association.cdn-apple.com^
+@@||app-site-association.networking.apple^
+@@||pos-device.apple.com^
+@@||iphonesubmissions.apple.com^
+@@||smp-device-content.apple.com^
+@@||idv.cdn-apple.com^
+@@||idv-prod1.apple.com^
+
+! -----------------------------------------------------------------------------
+! China-specific endpoints (enable only when devices/services in China require them)
+! -----------------------------------------------------------------------------
+! @@||apzones.com^
+! @@||icloud.com.cn^
+! @@||ocsp.digicert.cn^
