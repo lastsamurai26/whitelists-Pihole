@@ -1,0 +1,55 @@
+! Title: Ubisoft / Ubisoft Connect Allowlist
+! Description: ABP-style exception rules for Ubisoft websites, Ubisoft Connect,
+! account/login services, store/content delivery and observed Ubisoft CDN hosts.
+! Format: Adblock Plus domain exception rules (starting with @@).
+!
+! Note:
+! - ubisoft.com, ubi.com, ubisoftconnect.com and uplay.com are broad vendor-domain
+!   exceptions. They also cover future subdomains of those domains.
+! - Third-party CDN provider domains are NOT whitelisted globally. Only the
+!   observed Ubisoft-specific CDN hostnames below are included.
+! - Ubisoft does not publish a single complete, permanent hostname allowlist.
+!   Actual endpoints can vary by game, region and service.
+!
+! Core Ubisoft domains
+@@||ubisoft.com^
+@@||ubi.com^
+@@||ubisoftconnect.com^
+@@||uplay.com^
+
+! Account, login and client services
+@@||account.ubisoft.com^
+@@||connect.ubisoft.com^
+@@||register.ubisoft.com^
+@@||uplaypc-s-ubisoft.cdn.ubi.com^
+@@||ubiservices.cdn.ubi.com^
+
+! Store, game pages, news, social and client content
+@@||store.ubisoft.com^
+@@||game-page.cdn.ubisoft.com^
+@@||live-feed.cdn.ubisoft.com^
+@@||social.cdn.ubisoft.com^
+@@||cms-cache.ubisoft.com^
+@@||avatars.ubisoft.com^
+@@||www.ubisoft.com^
+
+! Ubisoft Connect overlay and static resources
+@@||overlay.ubisoft.com^
+@@||overlay.cdn.ubisoft.com^
+@@||static-overlay.ubisoft.com^
+@@||static-dm.ubisoft.com^
+@@||staticctf.ubisoft.com^
+@@||static-news.ubisoft.com^
+@@||ubistatic-a.ubisoft.com^
+@@||ubistatic-a.akamaihd.net^
+@@||ubistatic3-a.akamaihd.net^
+@@||static3.cdn.ubi.com^
+@@||static.cdn.ubi.com^
+@@||files.cdn.ubisoft.com^
+@@||dmx.upc.ubisoft.com^
+
+! Ubisoft-specific Akamai-hosted static resources observed in use
+@@||static-dm.akamaized.net^
+@@||staticctf.akamaized.net^
+
+! End of list

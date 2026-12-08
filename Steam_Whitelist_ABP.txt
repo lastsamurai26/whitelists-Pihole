@@ -1,0 +1,23 @@
+! Title: Steam / Valve Allowlist
+! Description: ABP-style exception rules for Steam login, store, community,
+! downloads, user content and static client/web resources.
+! Format: Adblock Plus domain exception rules (starting with @@).
+!
+! The domains in the core section are explicitly listed by Steam Support as
+! domains to allow for generic Steam HTTP/HTTPS requests.
+!
+! Core Steam domains
+@@||steampowered.com^
+@@||steamcommunity.com^
+@@||steamgames.com^
+@@||steamusercontent.com^
+@@||steamcontent.com^
+@@||steamstatic.com^
+
+! Optional: Steam Support also lists akamaihd.net as a domain that may be needed
+! for generic Steam HTTP/HTTPS requests. This is a shared CDN domain, not a
+! Steam-owned domain. Enabling this rule may allow unrelated sites hosted there.
+! Uncomment only if Steam downloads/content still fail without it:
+! @@||akamaihd.net^
+
+! End of list
