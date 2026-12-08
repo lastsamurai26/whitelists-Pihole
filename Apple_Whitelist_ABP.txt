@@ -27,7 +27,8 @@
 @@||playground-assets-cdn.apple.com^
 @@||playground-cdn.apple.com^
 @@||sylvan.apple.com^
-
+music.apple.com
+www.music.apple.com
 
 ! -----------------------------------------------------------------------------
 ! Apple Account, device setup and activation
@@ -66,10 +67,7 @@
 @@||apple-native-relay.apple.com^
 @@||guzzoni.apple.com^
 @@||smoot.apple.com^
-@@||apple-relay.cloudflare.com^
-@@||apple-relay.fastly-edge.com^
-@@||cp4.cloudflare.com^
-@@||apple-relay.apple.com^
+
 
 ! -----------------------------------------------------------------------------
 ! Apple Push Notifications and device management
@@ -167,9 +165,3 @@
 @@||idv.cdn-apple.com^
 @@||idv-prod1.apple.com^
 
-! -----------------------------------------------------------------------------
-! China-specific endpoints (enable only when devices/services in China require them)
-! -----------------------------------------------------------------------------
-! @@||apzones.com^
-! @@||icloud.com.cn^
-! @@||ocsp.digicert.cn^
